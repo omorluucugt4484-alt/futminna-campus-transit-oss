@@ -47,6 +47,19 @@ Custom integrations are quoted separately.
 2. Months 4 to 6: pilot on one campus.
 3. Months 7 to 12: convert the pilot to a paid plan and approach two more universities.
 
+### Break-even estimate (Managed plan)
+These figures are planning assumptions to be checked against real quotes.
+
+| Item | Per year |
+|---|---|
+| Revenue per university | ₦1,500,000 |
+| Hosting and maps per university | ₦400,000 |
+| Support and training per university | ₦500,000 |
+| Contribution per university | ₦600,000 |
+| Shared fixed costs (development and administration) | ₦1,800,000 |
+
+Break-even is ₦1,800,000 ÷ ₦600,000 = **3 universities**, which matches the first-year target of the pilot plus two more. Year-one income will be lower because of the build and pilot period, so initial funding such as a grant or sponsorship is needed.
+
 ## 6. IP protection
 - AGPLv3 requires those who offer a modified version over a network to make its source available to users.
 - A CLA gives the maintainer the rights needed for dual licensing.
