@@ -58,7 +58,7 @@ These figures are planning assumptions to be checked against real quotes.
 | Contribution per university | ₦600,000 |
 | Shared fixed costs (development and administration) | ₦1,800,000 |
 
-Break-even is ₦1,800,000 ÷ ₦600,000 = **3 universities**, which matches the first-year target of the pilot plus two more. Year-one income will be lower because of the build and pilot period, so initial funding such as a grant or sponsorship is needed.
+Break-even is ₦1,800,000 ÷ ₦600,000 = **3 paying universities**. This requires converting the pilot and signing both of the other universities approached. Year-one income will be lower because of the build and pilot period, so initial funding such as a grant or sponsorship is needed.
 
 ## 6. IP protection
 - AGPLv3 requires those who offer a modified version over a network to make its source available to users.
